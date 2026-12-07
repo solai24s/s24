@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The emblem in one colour, for Android's themed icons. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:scaleX="0.0715" android:scaleY="0.0715" android:translateX="18.214" android:translateY="18.250">
+        <group>
+            <clip-path android:pathData="M376 244L872 234L726 324L700 436L588 520L651 645L626 756L129 766L275 675L303 564L414 481L350 355L376 244Z" />
+            <path android:pathData="M376 244L872 234L726 324L700 436L588 520L651 645L626 756L129 766L275 675L303 564L414 481L350 355L376 244Z" android:strokeColor="#FFFFFFFF" android:strokeWidth="28" />
+        </group>
+        <path android:pathData="M393 264L797 256L708 311L682 424L563 513L630 648L609 736L204 744L293 689L321 576L440 487L371 352L393 264Z" android:strokeColor="#FFFFFFFF" android:strokeWidth="12" android:strokeMiterLimit="10" />
+        <path android:pathData="M550 284L525 395L585 514" android:strokeColor="#FFFFFFFF" android:strokeWidth="12" />
+        <path android:pathData="M415 486L476 605L450 717" android:strokeColor="#FFFFFFFF" android:strokeWidth="12" />
+        <path android:pathData="M408 295L395 350L510 577" android:strokeColor="#FFFFFFFF" android:strokeWidth="6" />
+        <path android:pathData="M592 705L605 650L490 423" android:strokeColor="#FFFFFFFF" android:strokeWidth="6" />
+    </group>
+</vector>

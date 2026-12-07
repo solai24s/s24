@@ -1,0 +1,23 @@
+<svg width="1000" height="1000" viewBox="0 0 1000 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1000" height="1000" fill="#F5F5F5"/>
+<g clip-path="url(#clip0_0_1)">
+<path d="M1000 0H0V1000H1000V0Z" fill="#F2EEDD"/>
+<path d="M376 244L872 234L726 324L700 436L588 520L651 645L626 756L129 766L275 675L303 564L414 481L350 355L376 244Z" fill="#F2EEDD"/>
+<mask id="stroke0_0_1" fill="white">
+<path d="M376 244L872 234L726 324L700 436L588 520L651 645L626 756L129 766L275 675L303 564L414 481L350 355L376 244Z"/>
+</mask>
+<path d="M376 244L872 234L726 324L700 436L588 520L651 645L626 756L129 766L275 675L303 564L414 481L350 355L376 244Z" stroke-width="28" stroke="#101110" mask="url(#stroke0_0_1)"/>
+<path d="M393 264L797 256L708 311L682 424L563 513L630 648L609 736L204 744L293 689L321 576L440 487L371 352L393 264Z" stroke-width="12" stroke-miterlimit="10" stroke="#101110"/>
+<path d="M550 284L525 395L585 514" stroke-width="12" stroke="#101110"/>
+<path d="M415 486L476 605L450 717" stroke-width="12" stroke="#101110"/>
+<path d="M408 295L395 350L510 577" stroke-width="6" stroke="#101110"/>
+<path d="M592 705L605 650L490 423" stroke-width="6" stroke="#101110"/>
+<path d="M747 269L787 268L740 297H721L747 269Z" fill="#C8F52A"/>
+<path d="M253 731L213 732L260 703H279L253 731Z" fill="#C8F52A"/>
+</g>
+<defs>
+<clipPath id="clip0_0_1">
+<rect width="1000" height="1000" fill="white"/>
+</clipPath>
+</defs>
+</svg>
