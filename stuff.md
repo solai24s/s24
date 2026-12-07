@@ -49,5 +49,6 @@ Open the folder in Android Studio, or run `gradlew.bat assembleDebug`. Release b
 
 ## Other apps by me
 
+- [ben](https://github.com/solai24s/ben): private Android web browser on Firefox's engine
 - [s24-effeciency-101](https://github.com/solai24s/s24-effeciency-101): S24 Design 2.0, the dot-matrix, battery-first redesign
 - [standbysolai](https://github.com/solai24s/standbysolai): bedside clock and music screen
